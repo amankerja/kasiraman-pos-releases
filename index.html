@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KASIRAMAN POS — Point of Sales Desktop</title>
+  <meta name="description" content="KASIRAMAN POS: Aplikasi kasir desktop (Windows) untuk toko retail, grosir, dan apotek. Offline-first, aman, dan cepat." />
+  <style>
+    :root { --blue:#0058bc; --blue-2:#0070eb; --ink:#191c1d; --muted:#555d6b; --line:#e1e3e4; }
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body { font-family: Segoe UI, Arial, sans-serif; color:var(--ink); background:#f7f9fb; line-height:1.55; }
+    .wrap { max-width:900px; margin:0 auto; padding:24px; }
+    header { background:var(--blue); color:#fff; padding:48px 24px; text-align:center; }
+    header .logo { font-size:15px; font-weight:700; opacity:.85; letter-spacing:2px; }
+    header h1 { font-size:34px; margin:10px 0 8px; font-weight:800; }
+    header p { font-size:15px; opacity:.92; max-width:640px; margin:0 auto; }
+    .btn { display:inline-block; margin-top:22px; padding:12px 22px; background:#fff; color:var(--blue); font-weight:700; border-radius:12px; text-decoration:none; font-size:14px; }
+    main { padding:32px 24px 48px; }
+    .card { background:#fff; border:1px solid var(--line); border-radius:16px; padding:22px; margin-bottom:18px; }
+    .card h2 { color:var(--blue); font-size:19px; margin-bottom:10px; }
+    .card h3 { margin:14px 0 6px; font-size:15px; }
+    .card p, .card li { font-size:14px; color:#3a3f47; }
+    .card ul { padding-left:20px; margin:6px 0; }
+    a.link { color:var(--blue); font-weight:600; text-decoration:none; }
+    footer { border-top:1px solid var(--line); padding:20px 24px; text-align:center; color:var(--muted); font-size:12px; }
+    footer a { color:var(--blue); }
+    table { width:100%; border-collapse:collapse; margin:8px 0; font-size:13px; }
+    th,td { border:1px solid var(--line); padding:7px 9px; text-align:left; }
+    th { background:#eef4ff; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">KASIRAMAN</div>
+    <h1>KASIRAMAN POS</h1>
+    <p>Point of Sales desktop untuk Windows — offline-first, cepat, dan aman untuk toko retail, grosir, dan apotek.</p>
+    <a class="btn" href="https://github.com/amankerja/kasiraman-pos-releases/releases/latest" target="_blank" rel="noopener">Unduh Versi Terbaru</a>
+  </header>
+
+  <main>
+    <div class="card">
+      <h2>Fitur Utama</h2>
+      <ul>
+        <li>Transaksi kasir cepat: klik barang / scan barcode, hitung <b>Tunai</b> / <b>QRIS</b>, cetak struk 58/80 mm.</li>
+        <li>Stok &amp; gudang: data barang, mutasi, opname, saldo awal, generator barcode EAN-13, retur beli/jual.</li>
+        <li>Harga grosir bertingkat (tiering) dengan cek cepat [F5].</li>
+        <li>Keuangan: hutang &amp; piutang, saldo awal, arus kas.</li>
+        <li>Laporan Laba/Rugi real-time dengan export <b>CSV</b> dan <b>PDF</b>.</li>
+        <li>Import/export masal data <b>Barang</b>, <b>Supplier</b>, dan <b>Pelanggan</b> lewat template CSV.</li>
+        <li>Hak akses peran (Owner / Manager / Kasir) berbasis PIN.</li>
+        <li>Auto-update melalui GitHub Releases.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>Informasi &amp; Dokumen</h2>
+      <ul>
+        <li><a class="link" href="privacy-policy.html">Kebijakan Privasi</a> — bagaimana data usaha Anda dikelola.</li>
+        <li><a class="link" href="about-developer.html">Tentang Pengembang</a> — profil KASIRAMAN.</li>
+        <li><a class="link" href="https://github.com/amankerja/kasiraman-pos-releases/releases" target="_blank" rel="noopener">Riwayat Rilis</a> — semua versi installer.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>Hubungi Kami</h2>
+      <p>Pembelian lisensi &amp; dukungan teknis: <b>+62 822-2308-9790</b> (WhatsApp).</p>
+      <p style="margin-top:8px">Mode usaha yang didukung: retail, minimarket, grosir, apotek/farmasi, restoran &amp; café, laundry, salon/barbershop, bengkel, petshop, fashion, kosmetik, konter HP, klinik, toko bangunan, dll.</p>
+    </div>
+  </main>
+
+  <footer>
+    © 2026 KASIRAMAN. Hak cipta dilindungi undang-undang. ·
+    <a href="privacy-policy.html">Privasi</a> · <a href="about-developer.html">Tentang Pengembang</a>
+  </footer>
+</body>
+</html>
